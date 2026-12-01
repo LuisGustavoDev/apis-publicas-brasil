@@ -40,7 +40,7 @@
         0
       ],
       "http": 503,
-      "ms": 341,
+      "ms": 353,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -57,7 +57,6 @@
       "historico": [
         1,
         1,
-        1,
         0,
         1,
         0,
@@ -80,6 +79,7 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
@@ -87,7 +87,7 @@
         1
       ],
       "http": 200,
-      "ms": 74,
+      "ms": 58,
       "ok": true,
       "openapi": false,
       "sem_chave": false,
@@ -98,8 +98,8 @@
       "aviso": null,
       "bloqueado": false,
       "cors": false,
-      "erro": null,
-      "formato": "json",
+      "erro": "SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)",
+      "formato": null,
       "funciona_do_exterior": false,
       "historico": [
         1,
@@ -111,7 +111,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -131,14 +130,15 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
-      "http": 200,
-      "ms": 69,
-      "ok": true,
+      "http": null,
+      "ms": null,
+      "ok": false,
       "openapi": null,
       "sem_chave": false,
-      "so_do_brasil": true,
+      "so_do_brasil": false,
       "testada_de": "brasil"
     },
     "ANTT Dados Abertos": {
@@ -149,7 +149,6 @@
       "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
-        0,
         1,
         1,
         1,
@@ -177,11 +176,12 @@
         0,
         1,
         0,
+        1,
         1,
         1
       ],
       "http": 200,
-      "ms": 162,
+      "ms": 268,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -228,7 +228,7 @@
         1
       ],
       "http": 401,
-      "ms": 62,
+      "ms": 116,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -275,7 +275,7 @@
         1
       ],
       "http": 200,
-      "ms": 283,
+      "ms": 235,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -369,7 +369,7 @@
         1
       ],
       "http": 200,
-      "ms": 82,
+      "ms": 117,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -416,7 +416,7 @@
         1
       ],
       "http": 200,
-      "ms": 801,
+      "ms": 796,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -427,15 +427,14 @@
       "aviso": null,
       "bloqueado": false,
       "cors": true,
-      "erro": "TimeoutError: timed out",
-      "formato": null,
-      "funciona_do_exterior": false,
+      "erro": null,
+      "formato": "json",
+      "funciona_do_exterior": true,
       "historico": [
         1,
         1,
         1,
         1,
-        1,
         0,
         0,
         1,
@@ -460,11 +459,12 @@
         1,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "http": null,
-      "ms": null,
-      "ok": false,
+      "http": 200,
+      "ms": 3544,
+      "ok": true,
       "openapi": null,
       "sem_chave": false,
       "so_do_brasil": false,
@@ -510,7 +510,7 @@
         1
       ],
       "http": 429,
-      "ms": 163,
+      "ms": 95,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -557,7 +557,7 @@
         1
       ],
       "http": 429,
-      "ms": 45,
+      "ms": 55,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -572,7 +572,6 @@
       "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
-        0,
         1,
         1,
         1,
@@ -593,6 +592,7 @@
         1,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -604,7 +604,7 @@
         1
       ],
       "http": 200,
-      "ms": 1183,
+      "ms": 201,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -651,7 +651,7 @@
         1
       ],
       "http": 200,
-      "ms": 62,
+      "ms": 59,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -667,7 +667,6 @@
       "funciona_do_exterior": true,
       "historico": [
         1,
-        1,
         0,
         1,
         1,
@@ -694,11 +693,12 @@
         1,
         1,
         0,
+        1,
         1,
         1
       ],
       "http": 200,
-      "ms": 254,
+      "ms": 245,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -745,7 +745,7 @@
         1
       ],
       "http": 200,
-      "ms": 3347,
+      "ms": 691,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -792,7 +792,7 @@
         1
       ],
       "http": 200,
-      "ms": 106,
+      "ms": 259,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -839,7 +839,7 @@
         1
       ],
       "http": 200,
-      "ms": 342,
+      "ms": 115,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -886,7 +886,7 @@
         1
       ],
       "http": 200,
-      "ms": 132,
+      "ms": 97,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -933,7 +933,7 @@
         1
       ],
       "http": 200,
-      "ms": 88,
+      "ms": 3208,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -960,7 +960,6 @@
         1,
         1,
         1,
-        1,
         0,
         0,
         1,
@@ -975,12 +974,13 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1
       ],
       "http": 200,
-      "ms": 89,
+      "ms": 103,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1027,7 +1027,7 @@
         1
       ],
       "http": 200,
-      "ms": 614,
+      "ms": 663,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1074,7 +1074,7 @@
         1
       ],
       "http": 200,
-      "ms": 524,
+      "ms": 79,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1121,7 +1121,7 @@
         1
       ],
       "http": 200,
-      "ms": 229,
+      "ms": 271,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1140,7 +1140,7 @@
         1,
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1168,7 +1168,7 @@
         0
       ],
       "http": 404,
-      "ms": 348,
+      "ms": 393,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -1215,7 +1215,7 @@
         1
       ],
       "http": 200,
-      "ms": 192,
+      "ms": 168,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -1262,7 +1262,7 @@
         1
       ],
       "http": 401,
-      "ms": 620,
+      "ms": 599,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -1309,7 +1309,7 @@
         1
       ],
       "http": 200,
-      "ms": 74,
+      "ms": 41,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1356,7 +1356,7 @@
         1
       ],
       "http": 200,
-      "ms": 163,
+      "ms": 40,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1403,7 +1403,7 @@
         1
       ],
       "http": 200,
-      "ms": 116,
+      "ms": 79,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1450,7 +1450,7 @@
         0
       ],
       "http": 500,
-      "ms": 1182,
+      "ms": 1150,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -1497,7 +1497,7 @@
         1
       ],
       "http": 200,
-      "ms": 49,
+      "ms": 65,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1544,7 +1544,7 @@
         1
       ],
       "http": 200,
-      "ms": 47,
+      "ms": 73,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1591,7 +1591,7 @@
         1
       ],
       "http": 200,
-      "ms": 44,
+      "ms": 41,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1638,7 +1638,7 @@
         1
       ],
       "http": 200,
-      "ms": 56,
+      "ms": 57,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1685,7 +1685,7 @@
         1
       ],
       "http": 200,
-      "ms": 34,
+      "ms": 39,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1732,7 +1732,7 @@
         1
       ],
       "http": 200,
-      "ms": 48,
+      "ms": 36,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1779,7 +1779,7 @@
         1
       ],
       "http": 200,
-      "ms": 442,
+      "ms": 388,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1826,7 +1826,7 @@
         1
       ],
       "http": 200,
-      "ms": 1487,
+      "ms": 1344,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1873,7 +1873,7 @@
         1
       ],
       "http": 200,
-      "ms": 68,
+      "ms": 82,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1920,7 +1920,7 @@
         1
       ],
       "http": 200,
-      "ms": 823,
+      "ms": 791,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1967,7 +1967,7 @@
         1
       ],
       "http": 200,
-      "ms": 44,
+      "ms": 78,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -1978,11 +1978,10 @@
       "aviso": null,
       "bloqueado": false,
       "cors": false,
-      "erro": null,
-      "formato": "json",
+      "erro": "TimeoutError: The read operation timed out",
+      "formato": null,
       "funciona_do_exterior": true,
       "historico": [
-        1,
         0,
         1,
         1,
@@ -2011,11 +2010,12 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
-      "http": 200,
-      "ms": 497,
-      "ok": true,
+      "http": null,
+      "ms": null,
+      "ok": false,
       "openapi": null,
       "sem_chave": false,
       "so_do_brasil": false,
@@ -2061,7 +2061,7 @@
         0
       ],
       "http": 403,
-      "ms": 60,
+      "ms": 20,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -2108,7 +2108,7 @@
         1
       ],
       "http": 401,
-      "ms": 534,
+      "ms": 549,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -2123,7 +2123,6 @@
       "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
-        1,
         1,
         1,
         1,
@@ -2152,10 +2151,11 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "http": 200,
-      "ms": 415,
+      "ms": 349,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2202,7 +2202,7 @@
         1
       ],
       "http": 200,
-      "ms": 252,
+      "ms": 246,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2249,7 +2249,7 @@
         1
       ],
       "http": 200,
-      "ms": 63,
+      "ms": 99,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2296,7 +2296,7 @@
         1
       ],
       "http": 200,
-      "ms": 65,
+      "ms": 117,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2343,7 +2343,7 @@
         1
       ],
       "http": 401,
-      "ms": 243,
+      "ms": 242,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -2390,7 +2390,7 @@
         1
       ],
       "http": 200,
-      "ms": 54,
+      "ms": 59,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2405,13 +2405,13 @@
       "formato": null,
       "funciona_do_exterior": true,
       "historico": [
-        1,
         0,
         1,
         1,
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
@@ -2437,7 +2437,7 @@
         1
       ],
       "http": 400,
-      "ms": 201,
+      "ms": 146,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -2484,7 +2484,7 @@
         1
       ],
       "http": 200,
-      "ms": 208,
+      "ms": 230,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2531,7 +2531,7 @@
         1
       ],
       "http": 200,
-      "ms": 200,
+      "ms": 207,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2578,7 +2578,7 @@
         1
       ],
       "http": 401,
-      "ms": 437,
+      "ms": 378,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -2625,7 +2625,7 @@
         1
       ],
       "http": 200,
-      "ms": 397,
+      "ms": 2467,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2672,7 +2672,7 @@
         1
       ],
       "http": 200,
-      "ms": 320,
+      "ms": 196,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2687,7 +2687,6 @@
       "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
-        1,
         1,
         1,
         1,
@@ -2716,10 +2715,11 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "http": 200,
-      "ms": 131,
+      "ms": 130,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2742,8 +2742,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -2766,7 +2766,7 @@
         1
       ],
       "http": 200,
-      "ms": 212,
+      "ms": 260,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2813,7 +2813,7 @@
         1
       ],
       "http": 401,
-      "ms": 114,
+      "ms": 109,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -2860,7 +2860,7 @@
         1
       ],
       "http": 200,
-      "ms": 285,
+      "ms": 295,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2907,7 +2907,7 @@
         1
       ],
       "http": 200,
-      "ms": 997,
+      "ms": 773,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -2948,13 +2948,13 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1
       ],
       "http": 401,
-      "ms": 142,
+      "ms": 155,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -3001,7 +3001,7 @@
         1
       ],
       "http": 200,
-      "ms": 126,
+      "ms": 149,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3032,7 +3032,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         0,
@@ -3042,13 +3041,14 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
         1
       ],
       "http": 200,
-      "ms": 1631,
+      "ms": 10687,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3095,7 +3095,7 @@
         1
       ],
       "http": 200,
-      "ms": 346,
+      "ms": 456,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3110,7 +3110,6 @@
       "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
-        1,
         1,
         1,
         1,
@@ -3139,10 +3138,11 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "http": 200,
-      "ms": 142,
+      "ms": 99,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3174,9 +3174,9 @@
         1,
         1,
         1,
+        0,
+        0,
         1,
-        0,
-        0,
         1,
         1,
         1,
@@ -3189,7 +3189,7 @@
         1
       ],
       "http": 200,
-      "ms": 677,
+      "ms": 862,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3236,7 +3236,7 @@
         0
       ],
       "http": 403,
-      "ms": 192,
+      "ms": 129,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -3283,7 +3283,7 @@
         1
       ],
       "http": 401,
-      "ms": 629,
+      "ms": 355,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -3330,7 +3330,7 @@
         1
       ],
       "http": 200,
-      "ms": 279,
+      "ms": 346,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3377,7 +3377,7 @@
         1
       ],
       "http": 200,
-      "ms": 478,
+      "ms": 503,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3424,7 +3424,7 @@
         0
       ],
       "http": 403,
-      "ms": 1278,
+      "ms": 1068,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -3471,7 +3471,7 @@
         1
       ],
       "http": 200,
-      "ms": 729,
+      "ms": 655,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3518,7 +3518,7 @@
         1
       ],
       "http": 400,
-      "ms": 355,
+      "ms": 349,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -3565,7 +3565,7 @@
         1
       ],
       "http": 200,
-      "ms": 770,
+      "ms": 593,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -3612,7 +3612,7 @@
         0
       ],
       "http": 403,
-      "ms": 163,
+      "ms": 162,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -3659,7 +3659,7 @@
         1
       ],
       "http": 429,
-      "ms": 321,
+      "ms": 1080,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3719,9 +3719,8 @@
       "cors": true,
       "erro": "TimeoutError: The read operation timed out",
       "formato": null,
-      "funciona_do_exterior": true,
+      "funciona_do_exterior": false,
       "historico": [
-        1,
         0,
         1,
         1,
@@ -3750,6 +3749,7 @@
         0,
         0,
         1,
+        0,
         0
       ],
       "http": null,
@@ -3800,7 +3800,7 @@
         1
       ],
       "http": 200,
-      "ms": 122,
+      "ms": 134,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -3847,7 +3847,7 @@
         1
       ],
       "http": 200,
-      "ms": 278,
+      "ms": 183,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -3894,7 +3894,7 @@
         1
       ],
       "http": 200,
-      "ms": 60,
+      "ms": 45,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3941,7 +3941,7 @@
         1
       ],
       "http": 200,
-      "ms": 136,
+      "ms": 75,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -3988,7 +3988,7 @@
         1
       ],
       "http": 200,
-      "ms": 100,
+      "ms": 78,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4035,7 +4035,7 @@
         1
       ],
       "http": 200,
-      "ms": 65,
+      "ms": 56,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4082,7 +4082,7 @@
         1
       ],
       "http": 200,
-      "ms": 786,
+      "ms": 789,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4129,7 +4129,7 @@
         1
       ],
       "http": 200,
-      "ms": 102,
+      "ms": 56,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4176,7 +4176,7 @@
         1
       ],
       "http": 200,
-      "ms": 45,
+      "ms": 55,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4223,7 +4223,7 @@
         1
       ],
       "http": 200,
-      "ms": 111,
+      "ms": 115,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4270,7 +4270,7 @@
         1
       ],
       "http": 200,
-      "ms": 70,
+      "ms": 59,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4317,7 +4317,7 @@
         1
       ],
       "http": 200,
-      "ms": 69,
+      "ms": 49,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4345,7 +4345,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1,
         1,
         1,
@@ -4364,7 +4364,7 @@
         1
       ],
       "http": 200,
-      "ms": 1117,
+      "ms": 249,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4411,7 +4411,7 @@
         0
       ],
       "http": 404,
-      "ms": 725,
+      "ms": 221,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -4458,7 +4458,7 @@
         1
       ],
       "http": 200,
-      "ms": 97,
+      "ms": 4784,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4505,7 +4505,7 @@
         1
       ],
       "http": 200,
-      "ms": 562,
+      "ms": 910,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4599,7 +4599,7 @@
         1
       ],
       "http": 200,
-      "ms": 287,
+      "ms": 298,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4646,7 +4646,7 @@
         1
       ],
       "http": 200,
-      "ms": 790,
+      "ms": 623,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4693,7 +4693,7 @@
         1
       ],
       "http": 401,
-      "ms": 343,
+      "ms": 356,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -4740,7 +4740,7 @@
         1
       ],
       "http": 200,
-      "ms": 118,
+      "ms": 275,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4787,7 +4787,7 @@
         1
       ],
       "http": 200,
-      "ms": 541,
+      "ms": 492,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4834,7 +4834,7 @@
         1
       ],
       "http": 200,
-      "ms": 638,
+      "ms": 592,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4881,7 +4881,7 @@
         1
       ],
       "http": 200,
-      "ms": 358,
+      "ms": 274,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4928,7 +4928,7 @@
         1
       ],
       "http": 200,
-      "ms": 367,
+      "ms": 390,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -4975,7 +4975,7 @@
         1
       ],
       "http": 200,
-      "ms": 2020,
+      "ms": 1991,
       "ok": true,
       "openapi": false,
       "sem_chave": false,
@@ -5015,14 +5015,14 @@
         0,
         0,
         0,
-        0,
+        1,
         1,
         1,
         1,
         1
       ],
       "http": 200,
-      "ms": 637,
+      "ms": 685,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5069,7 +5069,7 @@
         1
       ],
       "http": 403,
-      "ms": 106,
+      "ms": 217,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -5116,7 +5116,7 @@
         1
       ],
       "http": 200,
-      "ms": 53,
+      "ms": 121,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5144,7 +5144,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -5153,6 +5152,7 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
@@ -5163,7 +5163,7 @@
         1
       ],
       "http": 200,
-      "ms": 283,
+      "ms": 98,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5174,8 +5174,8 @@
       "aviso": null,
       "bloqueado": false,
       "cors": true,
-      "erro": "HTTP 503",
-      "formato": null,
+      "erro": null,
+      "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
         1,
@@ -5185,7 +5185,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -5207,11 +5206,12 @@
         1,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "http": 503,
-      "ms": 523,
-      "ok": false,
+      "http": 200,
+      "ms": 559,
+      "ok": true,
       "openapi": null,
       "sem_chave": false,
       "so_do_brasil": false,
@@ -5257,7 +5257,7 @@
         1
       ],
       "http": 200,
-      "ms": 670,
+      "ms": 647,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5304,7 +5304,7 @@
         1
       ],
       "http": 200,
-      "ms": 293,
+      "ms": 292,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5351,7 +5351,7 @@
         1
       ],
       "http": 200,
-      "ms": 59,
+      "ms": 44,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5398,7 +5398,7 @@
         1
       ],
       "http": 401,
-      "ms": 180,
+      "ms": 213,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -5445,7 +5445,7 @@
         1
       ],
       "http": 200,
-      "ms": 506,
+      "ms": 175,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5462,7 +5462,7 @@
       "historico": [
         0,
         0,
-        0,
+        1,
         1,
         1,
         1,
@@ -5492,7 +5492,7 @@
         1
       ],
       "http": 200,
-      "ms": 768,
+      "ms": 1319,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5539,7 +5539,7 @@
         1
       ],
       "http": 200,
-      "ms": 345,
+      "ms": 342,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5586,7 +5586,7 @@
         1
       ],
       "http": 200,
-      "ms": 1343,
+      "ms": 968,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5633,7 +5633,7 @@
         1
       ],
       "http": 200,
-      "ms": 720,
+      "ms": 274,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5666,8 +5666,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -5680,7 +5680,7 @@
         1
       ],
       "http": 200,
-      "ms": 203,
+      "ms": 1121,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5727,7 +5727,7 @@
         1
       ],
       "http": 200,
-      "ms": 868,
+      "ms": 1003,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5761,8 +5761,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -5774,7 +5774,7 @@
         1
       ],
       "http": 200,
-      "ms": 4347,
+      "ms": 5533,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5821,7 +5821,7 @@
         1
       ],
       "http": 200,
-      "ms": 252,
+      "ms": 256,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5858,8 +5858,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -5868,7 +5868,7 @@
         1
       ],
       "http": 200,
-      "ms": 381,
+      "ms": 11627,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5915,7 +5915,7 @@
         1
       ],
       "http": 200,
-      "ms": 883,
+      "ms": 880,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5962,7 +5962,7 @@
         1
       ],
       "http": 200,
-      "ms": 710,
+      "ms": 703,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -5987,12 +5987,12 @@
         1,
         1,
         1,
-        1,
         0,
         0,
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
@@ -6009,7 +6009,7 @@
         1
       ],
       "http": 200,
-      "ms": 125,
+      "ms": 98,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6056,7 +6056,7 @@
         1
       ],
       "http": 200,
-      "ms": 879,
+      "ms": 869,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6103,7 +6103,7 @@
         1
       ],
       "http": 200,
-      "ms": 583,
+      "ms": 622,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6150,7 +6150,7 @@
         1
       ],
       "http": 200,
-      "ms": 716,
+      "ms": 707,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6197,7 +6197,7 @@
         1
       ],
       "http": 200,
-      "ms": 873,
+      "ms": 890,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6244,7 +6244,7 @@
         1
       ],
       "http": 200,
-      "ms": 873,
+      "ms": 884,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6291,7 +6291,7 @@
         1
       ],
       "http": 401,
-      "ms": 63,
+      "ms": 23,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -6338,7 +6338,7 @@
         1
       ],
       "http": 200,
-      "ms": 1210,
+      "ms": 773,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6385,7 +6385,7 @@
         1
       ],
       "http": 200,
-      "ms": 107,
+      "ms": 59,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6409,11 +6409,11 @@
         1,
         1,
         1,
+        0,
+        0,
+        0,
+        0,
         1,
-        0,
-        0,
-        0,
-        0,
         1,
         1,
         1,
@@ -6432,7 +6432,7 @@
         1
       ],
       "http": 200,
-      "ms": 374,
+      "ms": 82,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6479,7 +6479,7 @@
         1
       ],
       "http": 200,
-      "ms": 557,
+      "ms": 539,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6573,7 +6573,7 @@
         1
       ],
       "http": 401,
-      "ms": 344,
+      "ms": 359,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -6584,9 +6584,9 @@
       "aviso": null,
       "bloqueado": false,
       "cors": true,
-      "erro": null,
-      "formato": "outro",
-      "funciona_do_exterior": true,
+      "erro": "HTTP 502",
+      "formato": null,
+      "funciona_do_exterior": false,
       "historico": [
         0,
         0,
@@ -6596,7 +6596,6 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         1,
@@ -6617,11 +6616,12 @@
         0,
         0,
         1,
-        1
+        1,
+        0
       ],
-      "http": 200,
-      "ms": 27643,
-      "ok": true,
+      "http": 502,
+      "ms": 413,
+      "ok": false,
       "openapi": null,
       "sem_chave": false,
       "so_do_brasil": false,
@@ -6631,11 +6631,10 @@
       "aviso": null,
       "bloqueado": false,
       "cors": true,
-      "erro": null,
-      "formato": "json",
-      "funciona_do_exterior": true,
+      "erro": "TimeoutError: The read operation timed out",
+      "formato": null,
+      "funciona_do_exterior": false,
       "historico": [
-        1,
         1,
         1,
         1,
@@ -6664,11 +6663,12 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
-      "http": 200,
-      "ms": 2283,
-      "ok": true,
+      "http": null,
+      "ms": null,
+      "ok": false,
       "openapi": null,
       "sem_chave": false,
       "so_do_brasil": false,
@@ -6700,7 +6700,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -6708,13 +6707,14 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
         1
       ],
       "http": 200,
-      "ms": 619,
+      "ms": 247,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6738,8 +6738,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -6761,7 +6761,7 @@
         1
       ],
       "http": 200,
-      "ms": 629,
+      "ms": 659,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6808,7 +6808,7 @@
         1
       ],
       "http": 403,
-      "ms": 65,
+      "ms": 48,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -6855,7 +6855,7 @@
         1
       ],
       "http": 401,
-      "ms": 43,
+      "ms": 59,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -6902,7 +6902,7 @@
         1
       ],
       "http": 200,
-      "ms": 857,
+      "ms": 824,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6949,7 +6949,7 @@
         1
       ],
       "http": 200,
-      "ms": 210,
+      "ms": 409,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -6978,8 +6978,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -6996,7 +6996,7 @@
         1
       ],
       "http": 200,
-      "ms": 97,
+      "ms": 196,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7007,8 +7007,8 @@
       "aviso": null,
       "bloqueado": false,
       "cors": true,
-      "erro": "TimeoutError: timed out",
-      "formato": null,
+      "erro": null,
+      "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
         1,
@@ -7039,12 +7039,12 @@
         1,
         1,
         1,
-        1,
-        0
+        0,
+        1
       ],
-      "http": null,
-      "ms": null,
-      "ok": false,
+      "http": 200,
+      "ms": 64,
+      "ok": true,
       "openapi": null,
       "sem_chave": false,
       "so_do_brasil": false,
@@ -7085,12 +7085,12 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1
       ],
       "http": 200,
-      "ms": 259,
+      "ms": 252,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7137,7 +7137,7 @@
         1
       ],
       "http": 200,
-      "ms": 532,
+      "ms": 524,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7231,7 +7231,7 @@
         1
       ],
       "http": 401,
-      "ms": 57,
+      "ms": 323,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -7278,7 +7278,7 @@
         1
       ],
       "http": 200,
-      "ms": 65,
+      "ms": 329,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7325,7 +7325,7 @@
         1
       ],
       "http": 200,
-      "ms": 834,
+      "ms": 759,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7372,7 +7372,7 @@
         1
       ],
       "http": 200,
-      "ms": 568,
+      "ms": 577,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7419,7 +7419,7 @@
         1
       ],
       "http": 200,
-      "ms": 170,
+      "ms": 237,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7434,7 +7434,6 @@
       "formato": "json",
       "funciona_do_exterior": true,
       "historico": [
-        1,
         1,
         1,
         1,
@@ -7463,10 +7462,11 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "http": 200,
-      "ms": 23,
+      "ms": 58,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7513,7 +7513,7 @@
         0
       ],
       "http": 403,
-      "ms": 108,
+      "ms": 116,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -7560,7 +7560,7 @@
         1
       ],
       "http": 200,
-      "ms": 120,
+      "ms": 116,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7579,8 +7579,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -7607,7 +7607,7 @@
         1
       ],
       "http": 200,
-      "ms": 111,
+      "ms": 126,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7633,7 +7633,7 @@
         1,
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -7654,7 +7654,7 @@
         0
       ],
       "http": 500,
-      "ms": 693,
+      "ms": 742,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -7701,7 +7701,7 @@
         1
       ],
       "http": 401,
-      "ms": 317,
+      "ms": 233,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -7748,7 +7748,7 @@
         1
       ],
       "http": 200,
-      "ms": 52,
+      "ms": 156,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7781,10 +7781,10 @@
         1,
         1,
         1,
+        0,
+        0,
+        0,
         1,
-        0,
-        0,
-        0,
         1,
         1,
         1,
@@ -7795,7 +7795,7 @@
         1
       ],
       "http": 200,
-      "ms": 85,
+      "ms": 95,
       "ok": true,
       "openapi": false,
       "sem_chave": false,
@@ -7815,13 +7815,14 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "http": 200,
-      "ms": 424,
+      "ms": 435,
       "ok": true,
       "openapi": null,
-      "sem_chave": true,
+      "sem_chave": false,
       "so_do_brasil": false,
       "testada_de": "brasil"
     },
@@ -7865,7 +7866,7 @@
         1
       ],
       "http": 401,
-      "ms": 63,
+      "ms": 73,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -7912,7 +7913,7 @@
         1
       ],
       "http": 200,
-      "ms": 378,
+      "ms": 1014,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -7959,7 +7960,7 @@
         1
       ],
       "http": 200,
-      "ms": 96,
+      "ms": 75,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8006,7 +8007,7 @@
         1
       ],
       "http": 200,
-      "ms": 134,
+      "ms": 160,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8053,7 +8054,7 @@
         1
       ],
       "http": 429,
-      "ms": 246,
+      "ms": 573,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8100,7 +8101,7 @@
         1
       ],
       "http": 200,
-      "ms": 235,
+      "ms": 289,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8147,7 +8148,7 @@
         1
       ],
       "http": 200,
-      "ms": 218,
+      "ms": 228,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8194,7 +8195,7 @@
         1
       ],
       "http": 200,
-      "ms": 94,
+      "ms": 77,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8241,7 +8242,7 @@
         1
       ],
       "http": 200,
-      "ms": 559,
+      "ms": 1378,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8288,7 +8289,7 @@
         1
       ],
       "http": 200,
-      "ms": 9832,
+      "ms": 2120,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8313,7 +8314,6 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         0,
@@ -8329,13 +8329,14 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
         1
       ],
       "http": 200,
-      "ms": 877,
+      "ms": 1497,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8429,7 +8430,7 @@
         1
       ],
       "http": 200,
-      "ms": 243,
+      "ms": 79,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8476,7 +8477,7 @@
         1
       ],
       "http": 401,
-      "ms": 346,
+      "ms": 362,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -8523,7 +8524,7 @@
         0
       ],
       "http": 200,
-      "ms": 1272,
+      "ms": 1128,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -8570,7 +8571,7 @@
         1
       ],
       "http": 200,
-      "ms": 83,
+      "ms": 75,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8617,7 +8618,7 @@
         0
       ],
       "http": 403,
-      "ms": 240,
+      "ms": 208,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -8664,7 +8665,7 @@
         1
       ],
       "http": 200,
-      "ms": 370,
+      "ms": 408,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8711,7 +8712,7 @@
         1
       ],
       "http": 200,
-      "ms": 380,
+      "ms": 177,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8758,7 +8759,7 @@
         1
       ],
       "http": 200,
-      "ms": 757,
+      "ms": 746,
       "ok": true,
       "openapi": false,
       "sem_chave": false,
@@ -8805,7 +8806,7 @@
         1
       ],
       "http": 200,
-      "ms": 400,
+      "ms": 383,
       "ok": true,
       "openapi": false,
       "sem_chave": false,
@@ -8852,7 +8853,7 @@
         0
       ],
       "http": 403,
-      "ms": 599,
+      "ms": 619,
       "ok": false,
       "openapi": null,
       "sem_chave": false,
@@ -8899,7 +8900,7 @@
         1
       ],
       "http": 200,
-      "ms": 201,
+      "ms": 203,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8946,7 +8947,7 @@
         1
       ],
       "http": 200,
-      "ms": 1182,
+      "ms": 9413,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -8965,7 +8966,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1,
         1,
         1,
@@ -8993,7 +8994,7 @@
         1
       ],
       "http": 200,
-      "ms": 66,
+      "ms": 358,
       "ok": true,
       "openapi": true,
       "sem_chave": false,
@@ -9087,7 +9088,7 @@
         1
       ],
       "http": 200,
-      "ms": 613,
+      "ms": 442,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9134,7 +9135,7 @@
         0
       ],
       "http": 503,
-      "ms": 446,
+      "ms": 472,
       "ok": false,
       "openapi": null,
       "sem_chave": true,
@@ -9181,7 +9182,7 @@
         1
       ],
       "http": 200,
-      "ms": 427,
+      "ms": 375,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9228,7 +9229,7 @@
         1
       ],
       "http": 200,
-      "ms": 355,
+      "ms": 160,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9275,7 +9276,7 @@
         1
       ],
       "http": 200,
-      "ms": 827,
+      "ms": 680,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9322,7 +9323,7 @@
         1
       ],
       "http": 200,
-      "ms": 540,
+      "ms": 1544,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9369,7 +9370,7 @@
         1
       ],
       "http": 200,
-      "ms": 1065,
+      "ms": 978,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9416,7 +9417,7 @@
         1
       ],
       "http": 200,
-      "ms": 385,
+      "ms": 392,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9463,7 +9464,7 @@
         1
       ],
       "http": 200,
-      "ms": 147,
+      "ms": 60,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9510,7 +9511,7 @@
         1
       ],
       "http": 200,
-      "ms": 321,
+      "ms": 330,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9557,7 +9558,7 @@
         1
       ],
       "http": 200,
-      "ms": 398,
+      "ms": 318,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9604,7 +9605,7 @@
         1
       ],
       "http": 200,
-      "ms": 387,
+      "ms": 127,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9651,7 +9652,7 @@
         1
       ],
       "http": 200,
-      "ms": 213,
+      "ms": 177,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9698,7 +9699,7 @@
         1
       ],
       "http": 403,
-      "ms": 608,
+      "ms": 613,
       "ok": true,
       "openapi": null,
       "sem_chave": true,
@@ -9745,7 +9746,7 @@
         1
       ],
       "http": 200,
-      "ms": 1242,
+      "ms": 1207,
       "ok": true,
       "openapi": null,
       "sem_chave": false,
@@ -9753,5 +9754,5 @@
       "testada_de": "brasil"
     }
   },
-  "verificado_em": "2026-11-30T22:31:43Z"
+  "verificado_em": "2026-12-01T12:49:53Z"
 }
