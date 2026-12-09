@@ -193,6 +193,16 @@ apis:
     limite: "Sem chave: PETR4, VALE3, ITUB4 e MXRF11, 30 req/h por IP"
     exemplo: https://api.sldx.com.br/stock-price/petr4
 
+  - nome: Ipê
+    categoria: economia
+    descricao: Balanços da CVM, KPIs dos releases com página e trecho da fonte, e macro, de empresas da B3
+    docs: https://ipe.com.ai/developers
+    autenticacao: chave
+    limite: Chave grátis com 20 empresas
+    exemplo: https://ipe.com.ai/v1/docs
+    teste: false
+    teste_sem_chave: https://ipe.com.ai/v1/companies/PETR4
+
   # ---------- Governo, Legislativo e Justiça ----------
   - nome: Câmara dos Deputados
     categoria: governo
