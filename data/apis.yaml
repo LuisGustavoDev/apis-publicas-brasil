@@ -926,6 +926,13 @@ apis:
     autenticacao: nenhuma
     exemplo: https://open.er-api.com/v6/latest/BRL
 
+  - nome: AllRatesToday (aberta)
+    categoria: internacional
+    descricao: Câmbio diário do real para cerca de 30 moedas com as taxas de referência do BCE
+    docs: https://allratestoday.com/open-api/
+    autenticacao: nenhuma
+    exemplo: https://allratestoday.com/api/compat/frankfurter/latest?base=BRL
+
   - nome: Currency API (fawazahmed0)
     categoria: internacional
     descricao: Câmbio diário do real para moedas e criptomoedas, servido por CDN
