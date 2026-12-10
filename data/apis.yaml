@@ -609,6 +609,13 @@ apis:
     teste: false
     teste_sem_chave: https://api.cosmos.bluesoft.com.br/gtins/7891000100103.json
 
+  - nome: Contas da Lia
+    categoria: comercio
+    descricao: Cálculos trabalhistas e tributários com as tabelas de 2026 (salário líquido, INSS, IRRF, férias, rescisão, CBS)
+    docs: https://contasdalia.com.br/api/
+    autenticacao: nenhuma
+    exemplo: https://contasdalia.com.br/api/v1/salario-liquido?salario=3500
+
   # ---------- Livros, Cultura e Língua ----------
   - nome: A Bíblia Digital
     categoria: livros
