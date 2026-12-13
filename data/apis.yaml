@@ -672,6 +672,13 @@ apis:
     autenticacao: nenhuma
     exemplo: https://loteriascaixa-api.herokuapp.com/api/megasena/latest
 
+  - nome: ParlayAPI (cobertura histórica)
+    categoria: esportes
+    descricao: Quantidade de registros e datas inicial e final por fonte no arquivo do Brasileirão
+    docs: https://parlay-api.com/historical-coverage
+    autenticacao: nenhuma
+    exemplo: https://parlay-api.com/v1/historical/coverage?sport_key=soccer_brazil_campeonato
+
   - nome: Resultado Mega
     categoria: esportes
     descricao: Todos os concursos da Mega-Sena desde 1996, próximo concurso e estatísticas
