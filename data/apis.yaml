@@ -203,6 +203,13 @@ apis:
     teste: false
     teste_sem_chave: https://ipe.com.ai/v1/companies/PETR4
 
+  - nome: Observatório de Taxas
+    categoria: economia
+    descricao: Indicadores econômicos oficiais (Selic, IPCA, PTAX, Focus) com fonte, histórico desde 2015, JSON e CSV
+    docs: https://observatoriodetaxas.tec.br/dados/
+    autenticacao: nenhuma
+    exemplo: https://observatoriodetaxas.tec.br/data/series.json
+
   # ---------- Governo, Legislativo e Justiça ----------
   - nome: Câmara dos Deputados
     categoria: governo
